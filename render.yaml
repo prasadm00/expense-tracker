@@ -3,6 +3,7 @@ services:
     name: expense-tracker
     runtime: node
     plan: free
+    branch: main
     buildCommand: npm run build
     startCommand: npm start
     healthCheckPath: /api/health
